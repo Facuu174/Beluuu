@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Te Amo Mi Princesa 💕</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            font-family: 'Arial', sans-serif;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        svg {
+            width: 400px;
+            height: 400px;
+            filter: drop-shadow(0 0 20px rgba(255, 105, 180, 0.6));
+        }
+
+        .heart-path {
+            fill: none;
+            stroke: #ff1493;
+            stroke-width: 3;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+            animation: drawHeart 3s ease-in-out infinite;
+        }
+
+        @keyframes drawHeart {
+            0% {
+                stroke-dashoffset: 1000;
+            }
+            50% {
+                stroke-dashoffset: 0;
+            }
+            100% {
+                stroke-dashoffset: 0;
+            }
+        }
+
+        .text-container {
+            margin-top: 30px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        .text-container h1 {
+            color: white;
+            font-size: 2.5em;
+            text-shadow: 0 0 10px rgba(255, 20, 147, 0.8);
+            margin: 10px 0;
+        }
+
+        .heart-text {
+            font-size: 2em;
+            color: #ff1493;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.1);
+            }
+        }
+
+        audio {
+            margin-top: 30px;
+            width: 300px;
+            outline: none;
+        }
+
+        .info {
+            color: white;
+            margin-top: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <svg viewBox="0 0 100 100">
+            <path class="heart-path" d="M50,85 C20,65 5,50 5,35 C5,20 15,10 25,10 C35,10 45,20 50,30 C55,20 65,10 75,10 C85,10 95,20 95,35 C95,50 80,65 50,85 Z" />
+        </svg>
+
+        <div class="text-container">
+            <h1>Te Amo</h1>
+            <h2 style="color: #ff69b4;">Mi Princesa</h2>
+            <p class="heart-text">❤️ 💕 ❤️</p>
+        </div>
+
+        <audio controls>
+            <source src="loviu.mp3" type="audio/mpeg">
+            Tu navegador no soporta audio
+        </audio>
+
+        <div class="info">
+        </div>
+    </div>
+</body>
+</html>
